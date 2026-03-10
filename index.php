@@ -89,9 +89,9 @@
         <ol class="carousel-indicators" id="hero-carousel-indicators"></ol>
   
         <div class="carousel-inner" role="listbox">
-  
+
           <!-- Slide 1 -->
-          <div class="carousel-item active" style="background-image: url(assets/img/slide/hospital.jpg)">
+          <div class="carousel-item active" style="background-image: url(assets/img/long-hospital-corridor-with-empty-seats.jpg)">
             <div class="carousel-container">
               <div class="container">
                 <h2 class="animate__animated animate__fadeInDown">Welcome to <span>Dapmed Consultants</span></h2>
@@ -100,29 +100,29 @@
               </div>
             </div>
           </div>
-  
+
           <!-- Slide 2 -->
-          <div class="carousel-item" style="background-image: url(assets/img/slide/medical.jpg)">
+          <div class="carousel-item" style="background-image: url(assets/img/medical-advanced-linear-accelerator-therapeutic.jpg)">
             <div class="carousel-container">
               <div class="container">
                 <h2 class="animate__animated animate__fadeInDown">Healthcare Technology Management</h2>
-                <p class="animate__animated animate__fadeInUp">We offer expert services on health technology management and clinical engineering consulting.</p>
-                <a href="#about" class="btn-get-started animate__animated animate__fadeInUp scrollto">Get Started</a>
+                <p class="animate__animated animate__fadeInUp">Expert services in health technology management and clinical engineering consulting.</p>
+                <a href="#about" class="btn-get-started animate__animated animate__fadeInUp scrollto">Our Services</a>
               </div>
             </div>
           </div>
-  
+
           <!-- Slide 3 -->
-          <div class="carousel-item" style="background-image: url(assets/img/slide/manager2.jpg)">
+          <div class="carousel-item" style="background-image: url(assets/img/modern-equipment-operating-room-medical-devices-neurosurgery.jpg)">
             <div class="carousel-container">
               <div class="container">
                 <h2 class="animate__animated animate__fadeInDown">Healthcare Infrastructure Services</h2>
-                <p class="animate__animated animate__fadeInUp">We offer consulting services of healthcare infrastructures,small projects refurbishment compliance and risk management.</p>
-                <a href="#about" class="btn-get-started animate__animated animate__fadeInUp scrollto">Get Started</a>
+                <p class="animate__animated animate__fadeInUp">Consulting on healthcare infrastructure, compliance, refurbishment and risk management.</p>
+                <a href="#contact" class="btn-get-started animate__animated animate__fadeInUp scrollto">Contact Us</a>
               </div>
             </div>
           </div>
-  
+
         </div>
   
         <a class="carousel-control-prev" href="#heroCarousel" role="button" data-bs-slide="prev">
@@ -228,8 +228,8 @@
 
     <section id="call-to-action">
         <div class="container text-center" data-aos="zoom-in">
-          <h3>Call To Action</h3>
-          <p> Whether you have a question or anything else to ask, our team is ready to answer all your questions.<br> What can we help you with?</p>
+          <h3>Ready to Elevate Your Healthcare Facility?</h3>
+          <p>Whether you have a question or anything else to ask, our team is ready to answer all your questions.<br>What can we help you with?</p>
           <a class="cta-btn" href="tel:+27614955521">Get in touch</a>
         </div>
       </section><!-- End Call To Action Section -->
